@@ -106,3 +106,13 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+"""
+------------------------
+Note on AI Assistance:
+Approximately 50% of this codebase was developed with the assistance of 
+Artificial Intelligence (AI) tools. AI was utilized to help structure the 
+class-based architecture, optimize file-handling operations, and refine 
+error-handling mechanisms. All core logic, requirements, testing, and 
+final code integration were reviewed, verified, and customized by the author.
+"""
